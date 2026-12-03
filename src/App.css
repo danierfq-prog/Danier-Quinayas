@@ -31,15 +31,19 @@ a {
   font: inherit;
 }
 
-.pagina {
+.layout {
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem 0;
 }
 
-.layout {
+.cuerpo {
   display: flex;
   align-items: flex-start;
   gap: 1.5rem;
-  padding: 1.5rem 2rem 0;
+  flex: 1;
 }
 
 .sidebar {
@@ -234,6 +238,7 @@ a {
 
 .contenido {
   flex: 1;
+  min-width: 0;
   padding: 0 0 1.5rem;
 }
 
@@ -390,7 +395,7 @@ a {
 }
 
 @media (max-width: 760px) {
-  .layout {
+  .cuerpo {
     flex-direction: column;
   }
 
@@ -544,4 +549,38 @@ a {
     .tarjeta h3 {
         font-size: 1.1rem;
     }
+}
+/* ===== Opción activa del Sidebar (la agrega NavLink) ===== */
+.sidebar-menu a.active {
+  background-color: white;
+  color: #1f3864;
+  font-weight: bold;
+}
+
+/* ===== Estilo base de las páginas ===== */
+.pagina {
+  background-color: rgb(24, 138, 18);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #1c550d;
+}
+
+.pagina h2 {
+  margin-top: 0;
+  color: #000000;
+}
+
+.pagina-error {
+  border-top-color: #c0392b;
+}
+
+.pagina-error h2 {
+  color: #c0392b;
+}
+
+/* ===== Logo del encabezado como enlace ===== */
+.encabezado-marca {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
 }
